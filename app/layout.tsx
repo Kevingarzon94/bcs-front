@@ -27,6 +27,11 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
+        <nav className="bg-blue-900 text-white p-4 flex gap-6">
+          <a href="/" className="hover:underline">Login</a>
+          <a href="/products" className="hover:underline">Productos</a>
+          <a href="/onboarding" className="hover:underline">Onboarding</a>
+        </nav>
         {children}
       </body>
     </html>
